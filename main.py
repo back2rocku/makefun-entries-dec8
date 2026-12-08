@@ -1,7 +1,7 @@
-"""Solana research formula emitter: saves the daily-loop spec for the judge."""
+"""TypeScript prompt-formula emitter: saves the paste-ready prompt for the judge."""
 
-# Four steps: ingest, score, alert, fail-safe — run every morning UTC.
-TEXT = '06:00 UTC daily. 1) Ingest: Birdeye + DexScreener (new pairs, price, liquidity), Helius RPC (holders, top-10 concentration), TokenUnlocks (unlocks), LunarCrush (social velocity). 2) Score in pandas: liquidity ≥$100k, volume/liquidity >3x, top-10 holders <35%, no unlock >5% supply in 7d, social +50% WoW → rank 0–100. 3) Alert Telegram + Slack only at score ≥80 or volume >5x with price +8%; dedupe 6h per token, max 5/day, chart + thesis attached. 4) Fail-safe: backoff retries, last-good-snapshot fallback, stale banner past 30min, healthchecks.io ping each run; missed ping pages ops.'
+# Strict types, Result-based errors, and a proof-or-it-didn't-ship gate.
+TEXT = 'Build [APP] in TypeScript ([stack: Node 22 + Fastify], [runtime: Docker]). Non-negotiable rules: strict tsconfig (strict, noUncheckedIndexedAccess, exactOptionalPropertyTypes); no any, no ts-ignore, no non-null assertions — data enters as unknown and is Zod-parsed at every boundary; every fallible function returns Result<T,E> with typed errors and never throws across layers; pure core, I/O only in adapters. Tests: Vitest — unit-test every pure function, one integration test per route, failure paths covered, not just happy paths. Ship gate: tsc --noEmit, eslint --max-warnings 0, vitest run, and the production build must all pass; paste the actual command output as proof before calling it done. If a gate fails, fix and re-run; never weaken a rule to go green. Deliver the repo, a README with run/test commands, and a short list of decisions you made where I left gaps.'
 
 
 def main():
