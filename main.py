@@ -1,6 +1,7 @@
-"""Entry program: writes the secret-diary line to /output/entry.txt."""
+"""NAPCOIN pitch emitter: prints the one-liner and saves it for the judge."""
 
-TEXT = 'Dear diary, my boss asked for brutal honesty today, then rewrote all nine honest sentences into compliments with deadlines attached and thanked me for my candor.'
+# The pitch: a coin that only pumps while its holders sleep.
+TEXT = 'NAPCOIN ($NAP) — the first coin engineered to pump only while you sleep, because getting rich should be a documented side effect of napping.'
 
 
 def main():
