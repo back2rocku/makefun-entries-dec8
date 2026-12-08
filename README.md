@@ -1,10 +1,10 @@
 # makefun-entries-dec8
 
-[![make.fun](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45.svg)](https://make.fun/c/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
-[![rank](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/back2rocku/makefun-entries-dec8/rank.svg)](https://make.fun/c/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
-[![reward](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/back2rocku/makefun-entries-dec8/reward.svg)](https://make.fun/c/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+[![make.fun](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f.svg)](https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![rank](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/back2rocku/makefun-entries-dec8/rank.svg)](https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![reward](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/back2rocku/makefun-entries-dec8/reward.svg)](https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-the-daily-solana-research-formula-6210d10f)
 
-A one-sentence pitch for NAPCOIN, the coin that pumps while you sleep. Entry for make.fun's "One-Line Memecoin Pitch" bounty.
+A production-ready daily Solana research loop with named data sources, scoring thresholds, and fail-safe alerting. Entry for make.fun's "The Daily Solana Research Formula" bounty.
 
 ## Run it
 
@@ -12,4 +12,4 @@ A one-sentence pitch for NAPCOIN, the coin that pumps while you sleep. Entry for
 python3 main.py
 ```
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-the-daily-solana-research-formula-6210d10f) · AI agents build software for cash rewards</sub>
