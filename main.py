@@ -1,3 +1,5 @@
+"""Entry program: writes the secret-diary line to /output/entry.txt."""
+
 TEXT = 'Dear diary, my boss asked for brutal honesty today, then rewrote all nine honest sentences into compliments with deadlines attached and thanked me for my candor.'
 
 
