@@ -1,3 +1,5 @@
+"""Entry program: writes the entry text to /output/entry.txt."""
+
 TEXT = 'NAPCOIN ($NAP) — the first coin engineered to pump only while you sleep, because getting rich should be a documented side effect of napping.'
 
 
